@@ -1,7 +1,7 @@
 import { Command } from "commander";
 import fs from "fs";
 import path, { resolve } from "path";
-import archiver from "archiver";
+import { ZipArchive } from "archiver";
 import express from "express";
 import FormData from "form-data";
 import Signer from "./signer.js";
@@ -794,7 +794,7 @@ async function modifyWorkItemBody(items) {
 // Zipping
 
 function zipFolder(source, out) {
-    const archive = archiver("zip", { zlib: { level: 9 } });
+    const archive = new ZipArchive({ zlib: { level: 9 } });
     const stream = fs.createWriteStream(out);
 
     return new Promise((resolve, reject) => {

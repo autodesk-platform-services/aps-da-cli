@@ -10,10 +10,13 @@
   "author": "Adam Nagy",
   "license": "MIT",
   "dependencies": {
-    "archiver": "^7.0.1",
+    "archiver": "^8.0.0",
     "commander": "^12.1.0",
     "crypto": "^1.0.1",
     "express": "^4.21.0",
     "form-data": "^4.0.0"
+  },
+  "overrides": {
+    "readdir-glob": "^4.0.0"
   }
 }
